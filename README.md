@@ -51,7 +51,7 @@ See [src/aether/README.md](src/aether/README.md) for complete CLI documentation.
 | :------- | :---------- | :--------- | :--------- |
 | **Codex** | OpenAI Codex | GPT-5.2 Codex, GPT-5.3 Codex | `400k context` `Image Input` `OAuth` `Reasoning Modes` |
 | **ZhipuAI** | GLM Coding Plan | GLM-4.5, GLM-4.6, GLM-4.7, GLM-5, GLM-4.7-Flash | `256K context` `Web Search` `MCP SDK` `Free Tier` |
-| **MiniMax** | Coding Plan | MiniMax-M2.5, MiniMax-M2.1 | `205K context` `Web Search` `Thinking Mode` |
+| **MiniMax** | Coding Plan | MiniMax-M2.7, MiniMax-M2.5, MiniMax-M2.1 | `205K context` `Web Search` `Thinking Mode` |
 | **MoonshotAI** | Kimi For Coding | Kimi-K2-Thinking, Kimi-K2-0905-Preview | `256K context` `Agentic Coding` `Thinking Mode` |
 | **DeepSeek** | DeepSeek AI | DeepSeek-V3.2, DeepSeek-V3.2 Reasoner | `128K context` `GPT-5 Level Reasoning` |
 | **Chutes** | Chutes AI | Various models | `Global Request Limit` |
